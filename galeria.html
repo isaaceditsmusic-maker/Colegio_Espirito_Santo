@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galeria — Colégio Espírito Santo</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="top-bar">
+            <div><span>📞 [TELEFONE DO COLÉGIO]</span> <span>✉️ [EMAIL DO COLÉGIO]</span></div>
+            <div><span>Lubango, Huíla, Angola</span></div>
+        </div>
+        <div class="navbar">
+            <div class="logo-container">
+                <img src="imagens/logo.png" alt="Logotipo">
+                <div><h1>Colégio Espírito Santo</h1><span>Excelência e Rigor</span></div>
+            </div>
+            <nav class="nav-links">
+                <a href="index.html">INÍCIO</a>
+                <a href="sobre.html">SOBRE</a>
+                <a href="cursos.html">CURSOS</a>
+                <a href="professores.html">PROFESSORES</a>
+                <a href="admissoes.html">ADMISSÕES</a>
+                <a href="propinas.html">PROPINAS</a>
+                <a href="noticias.html">NOTÍCIAS</a>
+                <a href="galeria.html" class="active">GALERIA</a>
+                <a href="contactos.html">CONTACTOS</a>
+            </nav>
+            <div class="nav-buttons">
+                <a href="login.html" class="btn btn-outline">ENTRAR</a>
+                <a href="admissoes.html" class="btn btn-accent">MATRÍCULA</a>
+            </div>
+            <div class="hamburger">☰</div>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="section-title">
+            <h2>Galeria de Fotos</h2>
+            <p>Explore as instalações e momentos marcantes da nossa comunidade escolar</p>
+        </div>
+        <div style="display: flex; justify-content: center; gap: 10px; margin-bottom: 30px; flex-wrap: wrap;">
+            <button class="btn btn-primary filter-btn" data-filter="all">Todos</button>
+            <button class="btn btn-outline filter-btn" data-filter="escola">Escola</button>
+            <button class="btn btn-outline filter-btn" data-filter="eventos">Eventos</button>
+            <button class="btn btn-outline filter-btn" data-filter="alunos">Alunos</button>
+        </div>
+        <div class="grid-3">
+            <div class="card gallery-item escola">
+                <img src="imagens/escola.jpg" alt="Instalações">
+                <div class="card-body"><h3>Instalações do Colégio</h3></div>
+            </div>
+            <div class="card gallery-item eventos">
+                <img src="imagens/escola.jpg" alt="Evento">
+                <div class="card-body"><h3>Atividade Cultural</h3></div>
+            </div>
+            <div class="card gallery-item alunos">
+                <img src="imagens/escola.jpg" alt="Alunos">
+                <div class="card-body"><h3>Estudantes em Sala de Aula</h3></div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Colégio Espírito Santo — Lubango. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+</html>

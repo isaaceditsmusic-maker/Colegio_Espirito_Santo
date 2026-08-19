@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal do Aluno — Colégio Espírito Santo</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .portal-header {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+            color: var(--white);
+            padding: 40px 5%;
+            border-radius: var(--border-radius-lg);
+            margin-bottom: 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+        .portal-header h2 { font-size: 1.8rem; margin-bottom: 5px; }
+        .portal-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 24px;
+            margin-bottom: 30px;
+        }
+        .portal-card {
+            background: var(--white);
+            padding: 24px;
+            border-radius: var(--border-radius-lg);
+            box-shadow: var(--box-shadow);
+            border: 1px solid var(--gray-light);
+        }
+        .portal-card h3 {
+            color: var(--primary);
+            margin-bottom: 15px;
+            font-size: 1.2rem;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="top-bar">
+            <div><span>📞 [TELEFONE DO COLÉGIO]</span> <span>✉️ [EMAIL DO COLÉGIO]</span></div>
+            <div><span>Lubango, Huíla, Angola</span></div>
+        </div>
+        <div class="navbar">
+            <div class="logo-container">
+                <img src="imagens/logo.png" alt="Logotipo">
+                <div><h1>Colégio Espírito Santo</h1><span>Portal Académico</span></div>
+            </div>
+            <nav class="nav-links">
+                <a href="index.html">INÍCIO</a>
+                <a href="#" class="active">PORTAL</a>
+            </nav>
+            <div class="nav-buttons">
+                <button onclick="logout()" class="btn btn-outline" style="border-color: #EF4444; color: #EF4444;">TERMINAR SESSÃO</button>
+            </div>
+            <div class="hamburger">☰</div>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="portal-header">
+            <div>
+                <h2>Bem-vindo(a) ao Portal, Aluno(a)</h2>
+                <p id="displayProcesso" style="opacity: 0.9;">Processo Nº: A carregar...</p>
+            </div>
+            <div>
+                <span style="background: rgba(255,255,255,0.15); padding: 8px 16px; border-radius: 20px; font-size: 0.9rem;">Ano Letivo: 2026</span>
+            </div>
+        </div>
+
+        <div class="portal-grid">
+            <div class="portal-card">
+                <h3>📊 Resumo de Notas</h3>
+                <p>Consulte as suas avaliações contínuas, provas trimestrais e médias finais atualizadas.</p>
+                <div style="margin-top: 15px;">
+                    <span style="display:block; font-size:0.85rem; color:var(--gray);">1º Trimestre: <strong>14.5 Valores</strong></span>
+                    <span style="display:block; font-size:0.85rem; color:var(--gray); margin-top:5px;">2º Trimestre: <strong>15.0 Valores</strong></span>
+                </div>
+            </div>
+
+            <div class="portal-card">
+                <h3>📅 Horário Escolar</h3>
+                <p>Consulte as disciplinas, salas de aula e períodos letivos da sua turma.</p>
+                <a href="#" class="btn btn-outline" style="margin-top: 15px; width: 100%; font-size: 0.85rem;" onclick="alert('A descarregar horário em PDF...')">Descarregar Horário</a>
+            </div>
+
+            <div class="portal-card">
+                <h3>💳 Estado de Propinas</h3>
+                <p>Verifique o registo de pagamentos mensais e emolumentos escolares.</p>
+                <span style="display: inline-block; margin-top: 15px; background: #ECFDF5; color: #065F46; padding: 4px 10px; border-radius: 4px; font-size: 0.85rem; font-weight: 600;">Situação Regularizada</span>
+            </div>
+        </div>
+
+        <div class="portal-card">
+            <h3>📢 Avisos e Comunicados Recentes</h3>
+            <ul style="margin-top: 10px; padding-left: 15px; color: var(--gray);">
+                <li style="margin-bottom: 8px;">Reunião geral de encarregados de educação marcada para a próxima sexta-feira.</li>
+                <li>Entrega de trabalhos práticos de Física até ao final do mês.</li>
+            </ul>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Colégio Espírito Santo — Lubango. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Verificar se o aluno está logado
+        document.addEventListener('DOMContentLoaded', () => {
+            const processo = localStorage.getItem('alunoLogado');
+            if (!processo) {
+                alert('Acesso restrito! Por favor, faça login primeiro.');
+                window.location.href = 'login.html';
+            } else {
+                document.getElementById('displayProcesso').innerText = `Processo Nº: ${processo}`;
+            }
+        });
+
+        function logout() {
+            localStorage.removeItem('alunoLogado');
+            window.location.href = 'login.html';
+        }
+    </script>
+</body>
+</html>

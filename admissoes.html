@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admissões — Colégio Espírito Santo</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="top-bar">
+            <div><span>📞 [TELEFONE DO COLÉGIO]</span> <span>✉️ [EMAIL DO COLÉGIO]</span></div>
+            <div><span>Lubango, Huíla, Angola</span></div>
+        </div>
+        <div class="navbar">
+            <div class="logo-container">
+                <img src="imagens/logo.png" alt="Logotipo">
+                <div><h1>Colégio Espírito Santo</h1><span>Excelência e Rigor</span></div>
+            </div>
+            <nav class="nav-links">
+                <a href="index.html">INÍCIO</a>
+                <a href="sobre.html">SOBRE</a>
+                <a href="cursos.html">CURSOS</a>
+                <a href="professores.html">PROFESSORES</a>
+                <a href="admissoes.html" class="active">ADMISSÕES</a>
+                <a href="propinas.html">PROPINAS</a>
+                <a href="noticias.html">NOTÍCIAS</a>
+                <a href="galeria.html">GALERIA</a>
+                <a href="contactos.html">CONTACTOS</a>
+            </nav>
+            <div class="nav-buttons">
+                <a href="login.html" class="btn btn-outline">ENTRAR</a>
+                <a href="admissoes.html" class="btn btn-accent">MATRÍCULA</a>
+            </div>
+            <div class="hamburger">☰</div>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="section-title">
+            <h2>Processo de Admissão e Matrículas</h2>
+            <p>Garanta a vaga do seu educando de forma rápida e segura</p>
+        </div>
+        <div class="form-container">
+            <h3 style="color: var(--primary); margin-bottom: 20px; text-align: center;">Pré-Inscrição Online</h3>
+            <div class="success-message" id="successMessage"></div>
+            <form id="cadastroForm">
+                <div class="form-group">
+                    <label for="nome">Nome Completo do Aluno</label>
+                    <input type="text" id="nome" class="form-control" placeholder="Introduza o nome completo">
+                </div>
+                <div class="form-group">
+                    <label for="classe">Classe Desejada</label>
+                    <select id="classe" class="form-control">
+                        <option value="">Selecione a classe</option>
+                        <option value="primario">Ensino Primário</option>
+                        <option value="iciclo">Iº Ciclo</option>
+                        <option value="iiciclo">IIº Ciclo</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="senha">Palavra-passe provisória</label>
+                    <input type="password" id="senha" class="form-control" placeholder="Mínimo 6 caracteres">
+                </div>
+                <div class="form-group">
+                    <label for="confirmaSenha">Confirmar Palavra-passe</label>
+                    <input type="password" id="confirmaSenha" class="form-control" placeholder="Repita a palavra-passe">
+                </div>
+                <button type="submit" class="btn btn-primary" style="width: 100%;">Submeter Pré-Inscrição</button>
+            </form>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Colégio Espírito Santo — Lubango. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+</html>
